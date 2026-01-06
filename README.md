@@ -1,1 +1,12 @@
-# program32
+num=int(input("enter any number:"))
+flag=num%2
+if flag==0:
+print(num,"is an even number")
+elif flag ==1:
+print(num,"is an odd number")
+else:
+print("Error.Invalid input")
+Output:
+
+enter any number:43
+43 is an odd number
